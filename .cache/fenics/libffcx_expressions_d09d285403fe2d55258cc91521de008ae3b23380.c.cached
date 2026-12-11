@@ -1,0 +1,6 @@
+generating /root/.cache/fenics/libffcx_expressions_d09d285403fe2d55258cc91521de008ae3b23380.c
+setting the current directory to '/root/.cache/fenics'
+running build_ext
+building 'libffcx_expressions_d09d285403fe2d55258cc91521de008ae3b23380' extension
+x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC -I/dolfinx-env/lib/python3.12/site-packages/ffcx/codegeneration -I/dolfinx-env/include -I/usr/include/python3.12 -c libffcx_expressions_d09d285403fe2d55258cc91521de008ae3b23380.c -o ./libffcx_expressions_d09d285403fe2d55258cc91521de008ae3b23380.o -std=c17 -O2 -g0
+x86_64-linux-gnu-gcc -shared -Wl,-O1 -Wl,-Bsymbolic-functions -Wl,-Bsymbolic-functions -Wl,-z,relro -g -fwrapv -O2 ./libffcx_expressions_d09d285403fe2d55258cc91521de008ae3b23380.o -L/usr/lib/x86_64-linux-gnu -lm -o ./libffcx_expressions_d09d285403fe2d55258cc91521de008ae3b23380.cpython-312-x86_64-linux-gnu.so

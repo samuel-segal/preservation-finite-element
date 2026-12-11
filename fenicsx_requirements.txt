@@ -1,0 +1,5 @@
+jupyterlab
+pyvista[jupyter]
+pygmsh
+tqdm
+Pillow
